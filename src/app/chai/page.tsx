@@ -1,3 +1,5 @@
+import { Button } from "@/components/ui/button";
+
 function ChaiPage() {
   return (
     <main className="h-full flex justify-center items-center flex-col">
@@ -5,6 +7,9 @@ function ChaiPage() {
       <button className="px-6 py-2 bg-blue-500 rounded-2xl my-3">
         Test Button
       </button>
+      <Button>ShadCN button</Button>
+
+      
     </main>
   );
 }
